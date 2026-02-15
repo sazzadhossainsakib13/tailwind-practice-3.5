@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/outline/index.js"></script>
+    <title>Dashboard</title>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .font-poppins { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 mx-auto max-w-[1440px]">
+<div class="p-4 sm:p-6 md:p-8">
+    <div class="flex justify-between items-center mb-6 sm:mb-8">
+        <h2 class="font-poppins text-2xl sm:text-3xl font-bold text-gray-900">Dashboard</h2>
+        <div class="flex items-center space-x-4">
+            <button class="text-gray-600 hover:text-gray-900"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" /></svg></button>
+            <button class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center font-poppins font-semibold">B</button>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-8 sm:mb-12">
+        <div class="bg-white rounded-lg p-4 sm:p-6 flex items-center justify-between">
+            <div>
+                <p class="text-gray-600 text-xs sm:text-sm font-medium uppercase mb-2">Total Task</p>
+                <p class="font-poppins text-3xl sm:text-4xl font-bold text-gray-900 mb-1">3</p>
+                <p class="text-gray-500 text-xs sm:text-sm">11 last month</p>
+            </div>
+            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center ml-4">
+                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg p-4 sm:p-6 flex items-center justify-between">
+            <div>
+                <p class="text-gray-600 text-xs sm:text-sm font-medium uppercase mb-2">Completed Task</p>
+                <p class="font-poppins text-3xl sm:text-4xl font-bold text-gray-900 mb-1">1</p>
+                <p class="text-gray-500 text-xs sm:text-sm">11 last month</p>
+            </div>
+            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center ml-4">
+                <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg p-4 sm:p-6 flex items-center justify-between">
+            <div>
+                <p class="text-gray-600 text-xs sm:text-sm font-medium uppercase mb-2">Task in Progress</p>
+                <p class="font-poppins text-3xl sm:text-4xl font-bold text-gray-900 mb-1">1</p>
+                <p class="text-gray-500 text-xs sm:text-sm">11 last month</p>
+            </div>
+            <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center ml-4">
+                <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg p-4 sm:p-6 flex items-center justify-between">
+            <div>
+                <p class="text-gray-600 text-xs sm:text-sm font-medium uppercase tracking-wide mb-2">Todos</p>
+                <p class="font-poppins text-3xl sm:text-4xl font-bold text-gray-900 mb-1">1</p>
+                <p class="text-gray-500 text-xs sm:text-sm">11 last month</p>
+            </div>
+            <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center ml-4">
+                <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-6 lg:gap-8">
+        <div class="bg-white">
+            <h3 class="font-poppins text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-6 px-4 pt-4 sm:pt-6">Today's Tasks</h3>
+            <div class="space-y-2">
+                <div class="flex items-center justify-between p-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                        <p class="font-medium ">Complete project proposal</p>
+                    </div>
+                    <span class="text-xs font-medium">High</span>
+                </div>
+                <div class="flex items-center justify-between p-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+                        <p class="font-medium text-gray-900">Review team updates</p>
+                    </div>
+                    <span class="text-xs font-medium ">Normal</span>
+                </div>
+                <div class="flex items-center justify-between p-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                        <p class="font-medium text-gray-900">Prepare for client meeting</p>
+                    </div>
+                    <span class="text-xs font-medium">Low</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white">
+            <h3 class="font-poppins text-lg sm:text-xl font-bold text-gray-900 mb-4 sm:mb-6 px-4 pt-4 sm:pt-6">All Tasks</h3>
+            <div class="overflow-hidden">
+                <div class="grid grid-cols-4 gap-2 sm:gap-4 px-4 sm:px-6 py-4">
+                    <p class="text-xs font-semibold text-gray-600 uppercase tracking-wide">Task Title</p>
+                    <p class="text-xs font-semibold text-gray-600 uppercase tracking-wide">Priority</p>
+                    <p class="text-xs font-semibold text-gray-600 uppercase tracking-wide">Team</p>
+                    <p class="text-xs font-semibold text-gray-600 uppercase tracking-wide">Created At</p>
+                </div>
+                <div>
+                    <div class="grid grid-cols-4 gap-2 sm:gap-4 px-4 sm:px-6 py-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                            <p class="text-xs sm:text-sm font-medium text-gray-900 truncate">Test Low Task</p>
+                        </div>
+                        <div>
+                            <span class="px-2 py-1 text-xs font-medium text-blue-700 bg-blue-100 rounded inline-block">Low</span>
+                        </div>
+                        <div class="flex items-center -space-x-2">
+                            <div class="w-6 h-6 bg-blue-400 rounded-full flex items-center justify-center text-white text-xs">CA</div>
+                            <div class="w-6 h-6 bg-green-400 rounded-full flex items-center justify-center text-white text-xs">JS</div>
+                            <div class="w-6 h-6 bg-yellow-400 rounded-full flex items-center justify-center text-white text-xs">B</div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-600">9 months ago</p>
+                    </div>
+                    <div class="grid grid-cols-4 gap-2 sm:gap-4 px-4 sm:px-6 py-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+                            <p class="text-xs sm:text-sm font-medium text-gray-900 truncate">Test task</p>
+                        </div>
+                        <div>
+                            <span class="px-2 py-1 text-xs font-medium text-gray-700 bg-gray-100 rounded inline-block">Normal</span>
+                        </div>
+                        <div class="flex items-center -space-x-2">
+                            <div class="w-6 h-6 bg-red-400 rounded-full flex items-center justify-center text-white text-xs">AJ</div>
+                            <div class="w-6 h-6 bg-purple-400 rounded-full flex items-center justify-center text-white text-xs">EV</div>
+                            <div class="w-6 h-6 bg-yellow-400 rounded-full flex items-center justify-center text-white text-xs">B</div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-600">9 months ago</p>
+                    </div>
+                    <div class="grid grid-cols-4 gap-2 sm:gap-4 px-4 sm:px-6 py-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                            <p class="text-xs sm:text-sm font-medium text-gray-900 truncate">Test task</p>
+                        </div>
+                        <div>
+                            <span class="px-2 py-1 text-xs font-medium text-red-700 bg-red-100 rounded inline-block">High</span>
+                        </div>
+                        <div class="flex items-center -space-x-2">
+                            <div class="w-6 h-6 bg-blue-400 rounded-full flex items-center justify-center text-white text-xs">CA</div>
+                            <div class="w-6 h-6 bg-green-400 rounded-full flex items-center justify-center text-white text-xs">JS</div>
+                            <div class="w-6 h-6 bg-red-400 rounded-full flex items-center justify-center text-white text-xs">AJ</div>
+                            <div class="w-6 h-6 bg-yellow-400 rounded-full flex items-center justify-center text-white text-xs">B</div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-600">10 months ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
